@@ -11,7 +11,7 @@ A full-stack, browser-based AI simulation tool for modeling urban transportation
 
 ## 🌐 Live Demo
 
-👉 [Click here to open the simulation](https://YOUR_USERNAME.github.io/traffic-metaverse/)
+👉 [Click here to open the simulation](https://riteshyadav33302111-cell.github.io/traffic-metaverse/)
 
 ---
 
