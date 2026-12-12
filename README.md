@@ -1,6 +1,6 @@
 # 🚦 AI Traffic Metaverse — Agent-Based Urban Simulation Platform
 
-A full-stack, browser-based AI simulation tool for modeling urban transportation systems using an agent-based approach. Roads form a live graph network, vehicles act as autonomous agents, and traffic behavior emerges purely from decentralized interactions — no hardcoded congestion patterns.
+A full-stack, browser-based AI simulation tool for modeling urban transportation system using an agent-based approach. Roads form a live graph network, vehicles act as autonomous agents, and traffic behavior emerges purely from decentralized interactions — no hardcoded congestion patterns.
 
 ![Platform](https://img.shields.io/badge/Platform-Browser-blue?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-JavaScript%20ES6-yellow?style=flat-square)
