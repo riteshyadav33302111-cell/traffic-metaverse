@@ -17,7 +17,7 @@ export const BEHAVIOR_PROFILES = {
   },
   normal: {
     maxSpeed: 2.6,
-    acceleration: 0.10,
+    acceleration: 0.20,
     deceleration: 0.18,
     followDistance: 28,
     reactionTime: 0.8,
