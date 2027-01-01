@@ -8,8 +8,8 @@ import { dist, lerpPoint, clamp, randBetween, pickRandom, angleTo, newId } from 
 export const BEHAVIOR_PROFILES = {
   aggressive: {
     maxSpeed: 3.8,
-    acceleration: 0.18,
-    deceleration: 0.25,
+    acceleration: 0.28,
+    deceleration: 0.26,
     followDistance: 19,
     reactionTime: 0.4,
     signalObedience: 0.85,
